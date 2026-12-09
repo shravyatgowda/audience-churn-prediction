@@ -1,0 +1,4 @@
+model,cv_recall,cv_precision,cv_roc_auc,test_recall_top20pct,test_recall,test_precision,test_roc_auc,test_pr_auc
+logreg_baseline,0.1847,0.6205,0.818,0.5836,0.1884,0.6526,0.8133,0.4385
+xgb_knn_impute,0.1922,0.547,0.8073,0.5653,0.1915,0.5943,0.7938,0.4167
+xgb_knn_impute_smote,0.235,0.5326,0.8004,0.5714,0.2462,0.6279,0.795,0.4189

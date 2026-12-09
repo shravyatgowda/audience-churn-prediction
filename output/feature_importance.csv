@@ -1,0 +1,14 @@
+feature,importance
+devices_count,0.30783054
+support_tickets_90d,0.1583478
+genres_watched,0.15452434
+plan_tier,0.105193555
+payment_failures_90d,0.06726132
+days_since_last_login,0.057895802
+sessions_per_week,0.048149984
+income_code,0.042082474
+household_size,0.021382408
+avg_session_minutes,0.011441794
+weekend_usage_share,0.009782147
+tenure_months,0.008654057
+age,0.00745377
